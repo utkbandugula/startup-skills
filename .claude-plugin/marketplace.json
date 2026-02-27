@@ -1,0 +1,23 @@
+{
+  "plugins": [
+    {
+      "name": "Startup Skills",
+      "id": "startup-skills",
+      "description": "AI agent skills for startup founders: product strategy, fundraising, growth, team building, metrics, customer research, and founder mindset.",
+      "version": "1.0.0",
+      "source": "https://github.com/utkbandugula/startup-skills",
+      "skills": [
+        "./skills/customer-research",
+        "./skills/founder-mindset",
+        "./skills/fundraising",
+        "./skills/growth-hacking",
+        "./skills/operations",
+        "./skills/product-market-fit",
+        "./skills/product-strategy",
+        "./skills/sales-strategy",
+        "./skills/startup-metrics",
+        "./skills/team-building"
+      ]
+    }
+  ]
+}
